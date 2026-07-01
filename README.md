@@ -1,5 +1,7 @@
 # claude_writing — Claude Code を使った文章作成ノウハウ集
 
+詳しくは [claude-writing.md](claude-writing.md) を参照。
+
 Claude Code CLI を使って、**自分の言葉を活かしながら質の高い文章を書く**ための知識・ワークフロー・プロンプトを蓄積するリポジトリ。
 
 Note 記事を主軸にノウハウを構築し、ブログ・レポート・マニュアル・SNS投稿などにも応用できるよう設計している。
@@ -26,6 +28,7 @@ Note 記事を主軸にノウハウを構築し、ブログ・レポート・マ
 ```
 claude_writing/
 ├── README.md        # このファイル（概要・使い方）
+├── ARTICLES.md      # Note記事一覧・ステータス管理（2026-07-01 note_draft_botから移管）
 ├── workflow.md      # 記事作成ワークフロー（11ステップ）
 ├── prompts.md       # 用途別プロンプト集
 ├── tips.md          # Claude Code 特有のテクニック

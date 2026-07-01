@@ -1,0 +1,52 @@
+# claude-writing — Claude Code を使った文章作成ノウハウ集
+
+Claude Code CLI を使って、自分の言葉を活かしながら文章を書くための知識・ワークフロー・プロンプトを蓄積するプロジェクト。Note記事を主軸に、ブログ・報告書・SNSにも応用できる設計。
+
+---
+
+## 概要
+
+| 項目 | 内容 |
+|---|---|
+| プロジェクトパス | `~/projects/claude_writing/` |
+| 目的 | 人間主導・対話型で文章を書くワークフローの蓄積とNote記事の下書き管理 |
+| 主役 | 書き手（自分）。Claudeは編集者・壁打ち相手 |
+| 哲学 | AIに丸投げしない。体験・視点は必ず人間が書く |
+| GitHub | https://github.com/masauehr/claude_writing |
+
+> **`note_draft_bot` との違い**
+> `note_draft_bot` はGAS + Claude APIによる**自動生成**ツール（[note-draft-bot.md](note-draft-bot.md)参照）。
+> `claude_writing` はClaude Code CLIを使った**人間主導の対話型ワークフロー**。媒体を問わず、Markdownで下書きを作り各媒体の形式に合わせて仕上げる思想。
+
+---
+
+## フォルダ構成
+
+```
+claude_writing/
+├── README.md        # 概要・クイックスタート
+├── CLAUDE.md         # ライティングルール（スタイル・禁止表現・役割分担）
+├── ARTICLES.md       # Note記事一覧・ステータス管理（2026-07-01 note_draft_botから移管）
+├── workflow.md       # 11ステップの記事作成ワークフロー
+├── prompts.md        # 用途別プロンプト集
+├── tips.md           # Claude Code特有のテクニック
+└── examples/
+    └── YYYYMMDD_媒体_テーマ.md  # 記事下書き（命名規則）
+```
+
+---
+
+## 執筆フロー
+
+1. `workflow.md` のステップ1〜3（テーマ・読者・ゴール）を埋める
+2. `prompts.md` の構成設計プロンプトで見出しを出させる
+3. 人間が見出しを取捨選択し、要点をメモ
+4. 執筆プロンプトで下書き生成、体験談を挿入
+5. 推敲プロンプトで改善
+6. タイトル・タグを決めて完成、`ARTICLES.md` のステータスとNote URLを更新
+
+---
+
+## 沿革
+
+2026-07-01、`note_draft_bot`（旧`note_articles`）に混在していた「人間が対話しながら書いたNote下書き」（`drafts/01`・`02`、`ARTICLES.md`）をこちらに統合。`note_draft_bot`はGAS自動生成の仕組みに純化した。
