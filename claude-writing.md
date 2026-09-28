@@ -14,8 +14,8 @@ Claude Code CLI を使って、自分の言葉を活かしながら文章を書�
 | 哲学 | AIに丸投げしない。体験・視点は必ず人間が書く |
 | GitHub | https://github.com/masauehr/claude_writing |
 
-> **`note_draft_bot` との違い（2026-09-29更新）**
-> `note_draft_bot` はREADME等から種データを拾い、Claude Codeを**ゴーストライター**に見立ててたたき台を書かせ、コメントで直しながら下書きを仕上げるワークショップ（[note-draft-bot.md](note-draft-bot.md)参照）。完成した下書きは`examples/`へ移してこちらに合流する。
+> **`note_ghost`（旧`note_draft_bot`）との違い（2026-09-29更新）**
+> `note_ghost` はREADME等から種データを拾い、Claude Codeを**ゴーストライター**に見立ててたたき台を書かせ、コメントで直しながら下書きを仕上げるワークショップ（[note-ghost.md](note-ghost.md)参照）。完成した下書きは`examples/`へ移してこちらに合流する。
 > `claude_writing` はここでの本格的な執筆・11ステップのワークフロー・完成後の記事管理（`ARTICLES.md`）を担う。素材（何をやったか・何が起きたか）は必ず人間が持ち込む点が軸。
 
 ---
@@ -50,3 +50,5 @@ claude_writing/
 ## 沿革
 
 2026-07-01、`note_draft_bot`（旧`note_articles`）に混在していた「人間が対話しながら書いたNote下書き」（`drafts/01`・`02`、`ARTICLES.md`）をこちらに統合。`note_draft_bot`はGAS自動生成の仕組みに純化した。
+
+2026-09-29、`note_draft_bot`がGAS+Google スプレッドシートの仕組みを廃止し、Claude Codeをゴーストライターに見立てて下書きを仕上げる方式に転換。同日、プロジェクト名も`note_ghost`に変更（フォルダ名・GitHubリポジトリ名とも）。完成した下書きは本プロジェクトの`examples/`へ移す運用で連携する（詳しくは[note-ghost.md](note-ghost.md)）。
