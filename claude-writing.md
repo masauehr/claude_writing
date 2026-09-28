@@ -14,9 +14,9 @@ Claude Code CLI を使って、自分の言葉を活かしながら文章を書�
 | 哲学 | AIに丸投げしない。体験・視点は必ず人間が書く |
 | GitHub | https://github.com/masauehr/claude_writing |
 
-> **`note_draft_bot` との違い**
-> `note_draft_bot` はGAS + Claude APIによる**自動生成**ツール（[note-draft-bot.md](note-draft-bot.md)参照）。
-> `claude_writing` はClaude Code CLIを使った**人間主導の対話型ワークフロー**。媒体を問わず、Markdownで下書きを作り各媒体の形式に合わせて仕上げる思想。
+> **`note_draft_bot` との違い（2026-09-29更新）**
+> `note_draft_bot` はREADME等から種データを拾い、Claude Codeを**ゴーストライター**に見立ててたたき台を書かせ、コメントで直しながら下書きを仕上げるワークショップ（[note-draft-bot.md](note-draft-bot.md)参照）。完成した下書きは`examples/`へ移してこちらに合流する。
+> `claude_writing` はここでの本格的な執筆・11ステップのワークフロー・完成後の記事管理（`ARTICLES.md`）を担う。素材（何をやったか・何が起きたか）は必ず人間が持ち込む点が軸。
 
 ---
 
