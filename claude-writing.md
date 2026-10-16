@@ -29,6 +29,8 @@ claude_writing/
 ├── ARTICLES.md       # Note記事一覧・ステータス管理（2026-07-01 note_draft_botから移管）
 ├── workflow.md       # 11ステップの記事作成ワークフロー
 ├── prompts.md        # 用途別プロンプト集
+├── prompts_reading_generic.md  # 図・資料を読ませるプロンプトの型（汎用）
+├── prompts_weather_chart.md    # 天気図を読ませるプロンプト（天気図専用）
 ├── tips.md           # Claude Code特有のテクニック
 └── examples/
     └── YYYYMMDD_媒体_テーマ.md  # 記事下書き（命名規則）
@@ -52,3 +54,7 @@ claude_writing/
 2026-07-01、`note_draft_bot`（旧`note_articles`）に混在していた「人間が対話しながら書いたNote下書き」（`drafts/01`・`02`、`ARTICLES.md`）をこちらに統合。`note_draft_bot`はGAS自動生成の仕組みに純化した。
 
 2026-09-29、`note_draft_bot`がGAS+Google スプレッドシートの仕組みを廃止し、Claude Codeをゴーストライターに見立てて下書きを仕上げる方式に転換。同日、プロジェクト名も`note_ghost`に変更（フォルダ名・GitHubリポジトリ名とも）。完成した下書きは本プロジェクトの`examples/`へ移す運用で連携する（詳しくは[note-ghost.md](note-ghost.md)）。
+
+2026-10-16、`weather_chart_vlm`（天気図をVLMに読ませて解説）の誤読対策から、他のチャットAIにも貼り付けて使えるプロンプトを抽出して追加。コードの共通部品にはせず（プロジェクト間の相互依存を避けるため）、文章として持つ。
+- `prompts_reading_generic.md`: 図・資料を読ませる汎用の型（先に列挙させる／まとめない／位置は目印との関係で書かせる／書いてあるものだけ書く／拡大画像を渡す／時点を追跡する、など）と、天気図での悪い例→良い例。
+- `prompts_weather_chart.md`: 気象庁の天気図・予想図・衛星画像向けの完成版プロンプト（低気圧・前線の列挙、海域名・風・雨の用語規則、予想図での低気圧の追跡）と使い方・限界。

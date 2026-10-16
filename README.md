@@ -31,6 +31,8 @@ claude_writing/
 ├── ARTICLES.md      # Note記事一覧・ステータス管理（2026-07-01 note_draft_botから移管）
 ├── workflow.md      # 記事作成ワークフロー（11ステップ）
 ├── prompts.md       # 用途別プロンプト集
+├── prompts_reading_generic.md  # 図・資料を読ませるプロンプトの型（汎用。2026-10-16追加）
+├── prompts_weather_chart.md    # 天気図を読ませるプロンプト（天気図専用。2026-10-16追加）
 ├── tips.md          # Claude Code 特有のテクニック
 └── examples/        # 実際の記事作成セッション例
     └── *.md
